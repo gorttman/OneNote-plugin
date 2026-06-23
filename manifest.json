@@ -1,0 +1,10 @@
+{
+  "id": "onenote-layout",
+  "name": "OneNote Layout",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Replicates Microsoft OneNote's navigation and layout paradigm inside Obsidian.",
+  "author": "OneNote Layout",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}
